@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contato</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+   </head>
+
+
+<header>
+
+    <div class="marcaEMPRESA">
+      <img src="logoESPADA.png" alt="Logo Sword Tech">
+      <h1>SWORD TECH</h1>
+    </div>
+  
+  <img src="callcenter.jpeg" class="img-fluid w-100" alt="Prédios da empresa">
+  <br>
+ <nav class="navbar navbar-translucent md:navbar-expand" data-bs-theme="dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand text-white" href="#">Contato</a>
+
+    <ul class="navbar-nav">
+
+      <li class="nav-item">
+        <a class="nav-link text-white"
+        href="index.html">Setores da Sword Tec</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link text-white"
+        href="nos.html">Sobre nós</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link text-white"
+        href="contato.html">Contato</a>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+</header>
+
+<body>
+ <main>
+
+
+
+
+
+  <div class="formulario-cabecalho">
+    <h2 id="cor">Central de Atendimento</h2>
+    <p>Entre em contato com a equipe Sword Tech.</p>
+  </div>
+
+  <form>
+
+    <div class="campo-formulario">
+      <label for="nome">Nome completo *</label>
+      <input type="text" id="nome" name="nome"
+        placeholder="Digite seu nome completo" required>
+    </div>
+
+    <div class="linha-formulario">
+
+      <div class="campo-formulario">
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" name="email"
+          placeholder="seuemail@exemplo.com" required>
+      </div>
+
+      <div class="campo-formulario">
+        <label for="telefone">Número para contato *</label>
+        <input type="tel" id="telefone" name="telefone"
+          placeholder="(00) 00000-0000" required>
+      </div>
+
+    </div>
+
+    <h3>Localização <small>(Opcional)</small></h3>
+
+    <div class="linha-formulario">
+
+      <div class="campo-formulario">
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" name="cidade"
+          placeholder="Sua cidade">
+      </div>
+
+      <div class="campo-formulario">
+        <label for="estado">Estado</label>
+        <input type="text" id="estado" name="estado"
+          placeholder="Seu estado">
+      </div>
+
+    </div>
+
+    <div class="linha-formulario">
+
+      <div class="campo-formulario">
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" name="endereco"
+          placeholder="Seu endereço">
+      </div>
+
+      <div class="campo-formulario">
+        <label for="pais">País</label>
+        <input type="text" id="pais" name="pais"
+          placeholder="Seu país">
+      </div>
+
+    </div>
+
+    <div class="campo-formulario">
+      <label for="motivo">Motivo do contato *</label>
+
+      <select id="motivo" name="motivo" required>
+        <option value="" selected disabled>
+          Selecione o motivo do contato
+        </option>
+
+        <option value="denuncia">Denúncia</option>
+        <option value="bolsas">Participação em bolsas</option>
+        <option value="associacao">Contato para associação</option>
+        <option value="escudeiro">Dúvidas sobre meu Escudeiro Tech (IA)</option>
+        <option value="parcerias">Parcerias</option>
+      </select>
+    </div>
+
+    <div class="campo-formulario">
+      <label for="documentos">
+        Anexar documentos <small>(Opcional — em caso de denúncia)</small>
+      </label>
+
+
+      <!--Tive q usar ia pra poder botar os arquivos -->
+      <input type="file" id="documentos" name="documentos"
+        accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"> 
+    </div>
+
+
+
+    <div class="campo-formulario">
+      <label for="mensagem">Descrição do atendimento *</label>
+      <textarea id="mensagem" name="mensagem"
+        rows="5"
+        placeholder="Descreva detalhadamente o motivo do seu contato..."
+        required></textarea>
+    </div>
+
+    <p class="aviso-formulario">
+      * Campos obrigatórios.
+    </p>
+
+    <div class="botoes-formulario">
+
+      <button type="button" class="botao-enviar">
+        Enviar formulário
+      </button>
+
+      <button type="reset" class="botao-apagar">
+        Apagar formulário
+      </button>
+
+    </div>
+
+  </form>
+</div>
+
+
+  <main/>
+
+<footer class="bg-black text-white text-center p-3 mt-4">
+  <p class="mb-0">
+    © Sword Tech e Associados<br>
+    Todos os direitos autorais reservados.<br>
+    "Em todas as revoluções pensando na liberdade,felicidade e segurança das gerações que existem e que virão"
+  </p>
+</footer>
+ </body>
